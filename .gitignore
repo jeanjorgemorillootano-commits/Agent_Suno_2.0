@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+suno_bot_data/
+suno_bot_data_system/
+test_downloads/
+test_trash_output*.txt
+debug_menu.png
+*.log

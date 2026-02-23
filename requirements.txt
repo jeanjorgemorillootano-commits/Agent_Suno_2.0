@@ -1,0 +1,7 @@
+customtkinter
+playwright
+mutagen
+appdirs
+librosa
+numpy
+send2trash

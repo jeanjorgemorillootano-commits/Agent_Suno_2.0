@@ -1,0 +1,55 @@
+﻿python : (node:17784) 
+[DEP0169] 
+DeprecationWarning: 
+`url.parse()` behavior is 
+not standardized and prone 
+to errors that have security 
+implications. Use the WHATWG 
+URL API instead. CVEs are 
+not issued for `url.parse()` 
+vulnerabilities.
+At line:1 char:1
++ python test_trash.py > 
+output_run.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified:     
+((node:17784) [D...u    
+lnerabilities.:Strin    g) 
+[], RemoteExcepti    on
+    + FullyQualifiedErro    
+rId : NativeCommandE    rror
+ 
+(Use `node 
+--trace-deprecation ...` to 
+show where the warning was 
+created)
+Launching system browser via debugger: C:\Program Files\Google\Chrome\Application\chrome.exe
+Waiting for browser to initialize...
+Connecting to browser...
+CDP Connection failed: BrowserType.connect_over_cdp: Timeout 180000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://localhost:9222
+  - <ws connecting> ws://localhost:9222/devtools/browser/9cad5b31-7c34-42e6-9485-5e06d404ec8d
+  - <ws connected> ws://localhost:9222/devtools/browser/9cad5b31-7c34-42e6-9485-5e06d404ec8d
+
+Falling back to bundled Chromium (Legacy)...
+--- Starting Auto Test ---
+[BOT] Login verified. Proceeding...
+[BOT] Generating (0/1) for 'Test Acoustic': Test Acoustic, 140 bpm
+[BOT] Clicked Create...
+[BOT] Warning: Could not verify if generation started.
+[BOT] Waiting for generation to finish (Max 120s)...
+[BOT] Generation marked as complete.
+[BOT] Attempting to download and process the 2 new tracks...
+[BOT] Download Error: Locator.wait_for: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("div[role=\"listbox\"], div[role=\"grid\"], ul, .react-window").first to be visible
+
+[BOT] Extra song generated (Target limit 1 reached). Trashing...
+[BOT] Deletion Error: Locator.wait_for: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("div[role=\"listbox\"], div[role=\"grid\"], ul, .react-window").first to be visible
+
+--- Auto Test Finished ---
